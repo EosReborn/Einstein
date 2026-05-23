@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ein-Stein viszonteladók – Tekintse meg termékeink viszonteladó partnereinknél személyesen.">
+  <title>Viszonteladók – Ein-Stein</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="header">
+  <div class="container header-inner">
+    <div class="logo"><a href="index.html"><img src="images.einstein/einstein-logo.png" alt="Ein-Stein"></a></div>
+    <nav class="nav-desktop">
+      <a href="index.html">Kezdőlap</a>
+      <a href="termekeink.html">Termékeink</a>
+      <a href="galeriak.html">Galéria</a>
+      <a href="kapcsolat.html">Kapcsolat</a>
+      <a href="viszonteladok.html" class="active">Viszonteladók</a>
+      <a href="gyik.html">GYIK</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:12px;">
+      <div class="lang-switch">
+        <a href="https://sk.ein-stein.hu" hreflang="sk">SK</a>
+        <a href="https://de.ein-stein.hu" hreflang="de">DE</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menü" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="nav-mobile" id="nav-mobile">
+  <a href="index.html" data-mobile-link>Kezdőlap</a>
+  <a href="termekeink.html" data-mobile-link>Termékeink</a>
+  <a href="galeriak.html" data-mobile-link>Galéria</a>
+  <a href="kapcsolat.html" data-mobile-link>Kapcsolat</a>
+  <a href="viszonteladok.html" class="active" data-mobile-link>Viszonteladók</a>
+  <a href="gyik.html" data-mobile-link>GYIK</a>
+  <div class="nav-mobile-sep"></div>
+  <div class="lang-switch"><a href="https://sk.ein-stein.hu">SK</a><a href="https://de.ein-stein.hu">DE</a></div>
+</nav>
+
+<div class="page-hero">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Kezdőlap</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Viszonteladók</span>
+    </div>
+    <span class="page-hero-label">Partnerhálózat</span>
+    <h1>Viszonteladók</h1>
+    <p>Termékeink viszonteladó partnereinknél személyesen is megtekinthetők.</p>
+  </div>
+</div>
+
+<main>
+  <section style="background:var(--white);">
+    <div class="container">
+      <div class="resellers-intro fade-in">
+        <div style="font-size:3rem;margin-bottom:16px;">🤝</div>
+        <h2 class="section-title">Termékeink viszonteladó partnereinknél tekinthetők meg!</h2>
+        <p>Az Ein-Stein termékeit viszonteladó partnereink értékesítik, ahol lehetősége van személyesen megtekinteni a burkolatokat, kerítéseket és egyéb termékeinket – élőben, valódi színeikben és textúrájukban.</p>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-bottom:48px;">
+        <div class="about-card fade-in">
+          <div class="about-card-icon">👁️</div>
+          <h3>Személyes megtekintés</h3>
+          <p>Fontos, hogy a fotók és a valódi termék között színbeli eltérés lehet – partnereink üzleteiben élőben láthatja kínálatunkat.</p>
+        </div>
+        <div class="about-card fade-in">
+          <div class="about-card-icon">📦</div>
+          <h3>Helyi készlet</h3>
+          <p>Partnereink saját készlettel rendelkeznek, így gyorsabban juthat hozzá a kívánt termékekhez.</p>
+        </div>
+        <div class="about-card fade-in">
+          <div class="about-card-icon">💬</div>
+          <h3>Szakmai tanácsadás</h3>
+          <p>Képzett partnereink segítenek a megfelelő termék kiválasztásában és a felhasználás kérdéseiben.</p>
+        </div>
+      </div>
+
+      <div class="notice-box fade-in">
+        <div class="notice-icon">📞</div>
+        <div class="notice-text">
+          <p>Az Önhöz legközelebbi viszonteladó partner elérhetőségéért kérjük, vegye fel velünk a kapcsolatot!</p>
+          <div style="display:flex;gap:12px;margin-top:14px;flex-wrap:wrap;">
+            <a href="tel:+36705559080" class="btn btn-primary" style="font-size:.87rem;padding:10px 20px;">📞 +36-70 555 9080</a>
+            <a href="mailto:einsteinkovek@gmail.com" class="btn btn-stone" style="font-size:.87rem;padding:10px 20px;">✉️ einsteinkovek@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="images.einstein/einstein-logo.png" alt="Ein-Stein">
+        <p>100%-ban magyar tulajdonú, győri családi vállalkozás. 5 év gyártói garanciával.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigáció</h4>
+        <ul>
+          <li><a href="index.html">Kezdőlap</a></li>
+          <li><a href="termekeink.html">Termékeink</a></li>
+          <li><a href="galeriak.html">Galéria</a></li>
+          <li><a href="kapcsolat.html">Kapcsolat</a></li>
+          <li><a href="viszonteladok.html">Viszonteladók</a></li>
+          <li><a href="gyik.html">GYIK</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Elérhetőség</h4>
+        <ul>
+          <li><a href="tel:+36705559080">+36-70 555 9080</a></li>
+          <li><a href="mailto:einsteinkovek@gmail.com">einsteinkovek@gmail.com</a></li>
+          <li><a href="adatvedelem.html">Adatvédelem</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2017 ein-stein.hu</span>
+      <a href="adatvedelem.html">Adatvédelmi nyilatkozat</a>
+    </div>
+  </div>
+</footer>
+
+<div id="cookie" role="alert">
+  <p id="cookie-text">Honlapunk sütiket (cookie-kat) használ. <a href="adatvedelem.html">Adatvédelem</a></p>
+  <div id="cookie-actions">
+    <button id="cookie-dismiss" type="button">Elutasítás</button>
+    <button id="cookie-button" type="button">Elfogadás</button>
+  </div>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
